@@ -1,0 +1,11 @@
+{
+  "name": "inotebook-root",
+  "version": "0.1.0",
+  "scripts": {
+    "both": "concurrently \"cd inotebook && npm run start\" \"cd inotebook/Backend && npm run start\""
+  },
+  "dependencies": {
+    "concurrently": "^9.2.1",
+    "prop-types": "^15.8.1"
+  }
+}
